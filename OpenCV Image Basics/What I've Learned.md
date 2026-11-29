@@ -1,6 +1,6 @@
 I played with a small, tested toolkit for: loading images, converting color spaces, resizing, cropping, blurring, and detecting edges. 
 
-The outcome of the lab may be found in `lab_summary.png`
+The outcome of the lab may be found in `OpenCV Image Basics/lab_summary.png`
 
 Below are my learning take-aways:
 1. `cv2.imread` returns a NumPy array of shape `(height, width, channels)` with dtype `uint8` (values 0 to 255). The channel order is **B, G, R**, while Matplotlib expects RGB. 
