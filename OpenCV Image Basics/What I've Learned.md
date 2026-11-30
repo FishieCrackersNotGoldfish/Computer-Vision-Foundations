@@ -1,4 +1,4 @@
-I played with a small, tested toolkit for: loading images, converting color spaces, resizing, cropping, blurring, and detecting edges. 
+In this lab I used a toolkit for: loading images, converting color spaces, resizing, cropping, blurring, and detecting edges. 
 
 The outcome of the lab may be found in `OpenCV Image Basics/lab_summary.png`
 
